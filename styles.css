@@ -373,6 +373,22 @@ body {
     padding: 2rem;
 }
 
+.footer-social {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+}
+
+.footer-link {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: var(--primary-color);
+}
+
 /* Animations */
 @keyframes fadeInUp {
     from {
